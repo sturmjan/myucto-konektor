@@ -10,7 +10,7 @@ Máme konektor pro:
 
 Objednávky z e-shopu se promítnou do účetnictví, takže je nemusíte přepisovat ručně.
 
-## Co konektor umí pro WooCommerce
+## Co konektor umí
 
 - **Doklady z objednávek:** faktury, zálohové faktury (proformy) a dobropisy
 - **Jazyk a měna objednávky:** česká nebo anglická faktura, CZK i EUR
